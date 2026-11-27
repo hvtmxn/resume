@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Визитка</title>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <a class="header__logo" href="/">
+        <p>ДБ</p>
+      </a>
+
+      <nav class="header__nav">
+        <a class="header__nav-link active" href="#about">Обо мне</a>
+        <a class="header__nav-link" href="#projects">Мои проекты</a>
+        <a class="header__nav-link" href="#contact">Контактная информация</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="hero__container">
+        <img class="hero__image" src="images/hero-image.jpg" alt="Я">
+        <div class="hero__content">
+          <div class="hero__text">
+            <h1 class="hero__name">
+              Дмитрий Бородин
+            </h1>
+            <h2 class="hero__job">
+              Программный инженер
+            </h2>
+            <ul class="hero__status">
+              <li class="hero__status-item">Открыт к стажировке / junior-позициям</li>
+            </ul>
+            <p class="hero__desc">
+              Проектирую и разрабатываю программные системы: от задумки до полноценного рабочего решения, сочетающего в себе сложную архитектуру и профессиональный дизайн.
+            </p>
+          </div>
+          <div class="hero__contact">
+            <a class="hero__contact-button" href="#contact">Свяжитесь со мной</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="projects" id="projects">
+      <div class="projects__container">
+        <div class="project">
+          <div class="project__content">
+            <h3 class="project__title">
+              Кейс в рамках хакатона
+            </h3>
+            <p class="project__desc">
+              Я принимал участие в хакатоне "Время IT", где за короткий срок участники реализовывали свои продукты с нуля. Там я принимал участие в качестве Frontend-разработчика и прокачал свои навыки в разработке.
+            </p>
+          </div>
+          <div class="project-gallery">
+
+            <button class="gallery__item gallery__item--main" data-index="0">
+              <img src="images/project-image11.jpg" alt="Фото проекта 1">
+            </button>
+
+            <button class="gallery__item" data-index="1">
+              <img src="images/project-image12.jpg" alt="Фото проекта 2">
+            </button>
+
+            <button class="gallery__item" data-index="2">
+              <img src="images/project-image13.jpg" alt="Фото проекта 3">
+            </button>
+
+            <button class="gallery__item" data-index="3">
+              <img src="images/project-image14.jpg" alt="Фото проекта 4">
+            </button>
+
+          </div>
+
+          <!-- Полноэкранный просмотр -->
+          <div class="gallery-modal" id="galleryModal" aria-hidden="true">
+            <button class="gallery-modal__close" aria-label="Закрыть">&times;</button>
+
+            <button class="gallery-modal__prev" aria-label="Предыдущее фото">&#10094;</button>
+
+            <img class="gallery-modal__image" src="" alt="">
+
+            <button class="gallery-modal__next" aria-label="Следующее фото">&#10095;</button>
+
+            <span class="gallery-modal__counter"></span>
+          </div>
+        </div>
+        <div class="project">
+          <img class="project-image" src="images/project-image2.jpg" alt="">
+          <div class="project__content">
+            <h3 class="project__title">
+              Сайт-визитка
+            </h3>
+            <p class="project__desc">
+              Этот сайт также был разработан мной в короткий срок с использованием HTML, CSS и технологий адаптивной вёрстки в качестве лабораторной работы по основам цифровой грамотности.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="stack" id="contact">
+  <div class="stack__container">
+    <h3 class="stack__title">
+      Навыки и стек
+    </h3>
+
+    <div class="stack__content">
+
+      <div class="stack__column">
+        <h4 class="stack__subtitle">
+          Задачи, которые я выполняю
+        </h4>
+
+        <ul class="stack__list">
+          <li class="stack__item">
+            <h5 class="stack__item-title">
+              Разработка программного обеспечения.
+            </h5>
+            <p class="stack__text">
+              Проектирование сайтов, приложений
+              и готовых бизнес-решений с нуля.
+            </p>
+          </li>
+
+          <li class="stack__item">
+            <h5 class="stack__item-title">
+              Вёрстка по макету.
+            </h5>
+            <p class="stack__text">
+              Перенос дизайна из Figma в HTML и CSS
+              с соблюдением структуры и визуального стиля.
+            </p>
+          </li>
+
+          <li class="stack__item">
+            <h5 class="stack__item-title">
+              Адаптация продукта.
+            </h5>
+            <p class="stack__text">
+              Создание страниц, которые корректно отображаются
+              на компьютерах, планшетах и смартфонах.
+            </p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="stack__column">
+        <h4 class="stack__subtitle">
+          Стек и бэкграунд
+        </h4>
+
+        <ul class="stack__list">
+          <li class="stack__item">
+            <h5 class="stack__item-title">
+              Стек:
+            </h5>
+            <p class="stack__text">
+              HTML, CSS, JavaScript, Python
+              фреймворки Django, FastApi, etc.
+            </p>
+          </li>
+
+          <li class="stack__item">
+            <h5 class="stack__item-title">
+              Инструменты:
+            </h5>
+            <p class="stack__text">
+              Visual Studio Code, Git,
+              GitHub, Figma, DevTools.
+            </p>
+          </li>
+
+          <li class="stack__item">
+            <h5 class="stack__item-title">
+              Образование:
+            </h5>
+            <p class="stack__text">
+              Студент 1 курса бакалавриата ГУАП,
+              Направление: программная инженерия.
+            </p>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__contacts">
+        <h2 class="footer__title">Свяжитесь со мной!</h2>
+
+        <p class="footer__social">Телеграм: <a href="https://t.me/hvtmxn">@hvtmxn</a></p>
+        <p class="footer__social">ВК: <a href="https://vk.ru/borodin1411">@borodin1411</a></p>
+        <p class="footer__social">Почта: <a href="mailto:borodinda1411@gmail.com">borodinda1411@gmail.com</a></p>
+        <p class="footer__social">Телефон: <a href="tel:+79177632752">+7 (917) 763-27-52</a></p>
+
+        <ul class="footer__list">
+          <li><a href="https://t.me/hvtmxn"><img src="images/telegram.svg" alt="Телеграм"></a></li>
+          <li><a href="https://vk.ru/borodin1411"><img src="images/vk.svg" alt="ВКонтакте"></a></li>
+          <li><a href="mailto:borodinda1411@gmail.com"><img src="images/gmail.svg" alt="Почта"></a></li>
+        </ul>
+        <p class="footer__copy">Санкт-Петербург, 2026</p>
+      </div>
+
+      <form class="footer__form" action="#" method="post">
+        <label class="form__field">
+          <span>Почта</span>
+          <input type="email" name="email" placeholder="example@gmail.com" required>
+        </label>
+
+        <label class="form__field">
+          <span>Имя</span>
+          <input type="text" name="name" placeholder="Иванов Иван" required>
+        </label>
+
+        <label class="form__field">
+          <span>Сообщение</span>
+          <textarea name="message" rows="3" placeholder="Введите сообщение" required></textarea>
+        </label>
+
+        <button class="form__button" type="submit">ОТПРАВИТЬ</button>
+      </form>
+    </div>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
